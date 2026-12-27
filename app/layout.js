@@ -1,0 +1,2 @@
+export const metadata={title:'Šumski Drugari, vesele dječije pjesmice',description:'Pjevaj s Medom, Zekom, Lijom i Ptičicom.',icons:{icon:'/logo.png'}};
+export default function Layout({children}){return(<html lang="bs" suppressHydrationWarning><head><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;800&display=swap" rel="stylesheet"/></head><body>{children}</body></html>)}
